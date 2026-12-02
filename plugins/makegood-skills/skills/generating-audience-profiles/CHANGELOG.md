@@ -4,6 +4,11 @@ All notable changes to this skill are documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this skill follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] — 2026-12-02
+
+### Changed
+- License copyright holder corrected to "Managed Word, LLC dba Make Good", the company's legal name. The license terms (MIT) are unchanged, and so is the skill.
+
 ## [1.0.0] — 2026-08-21
 
 First release. The skill was built and then refined across five iteration rounds against a complete real-world build through Phase 4; the sections below record what each round changed and why, since every one of them is a behavioral difference a user of 1.0.0 inherits.
@@ -66,4 +71,5 @@ First release. The skill was built and then refined across five iteration rounds
 
 ---
 
+[1.0.1]: https://github.com/WeMakeGood/generating-audience-profiles/releases/tag/v1.0.1
 [1.0.0]: https://github.com/WeMakeGood/generating-audience-profiles/releases/tag/v1.0.0

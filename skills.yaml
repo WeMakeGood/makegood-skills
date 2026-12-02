@@ -15,15 +15,15 @@ skills:
 
   - name: building-context-libraries
     repo: WeMakeGood/building-context-libraries
-    tag: v1.11.0
+    tag: v1.11.1
 
   - name: cleaning-transcripts
     repo: WeMakeGood/cleaning-transcripts
-    tag: v1.2.0
+    tag: v1.2.1
 
   - name: creating-organization-dossiers
     repo: WeMakeGood/creating-organization-dossiers
-    tag: v1.0.1
+    tag: v1.0.2
 
   - name: creating-skills
     repo: WeMakeGood/creating-skills
@@ -31,64 +31,64 @@ skills:
 
   - name: designing-article-series
     repo: WeMakeGood/designing-article-series
-    tag: v1.1.0
+    tag: v1.1.1
 
   - name: designing-websites
     repo: WeMakeGood/designing-websites
-    tag: v2.1.2
+    tag: v2.1.3
 
   - name: drafting-articles
     repo: WeMakeGood/drafting-articles
-    tag: v1.1.0
+    tag: v1.1.1
 
   - name: extracting-voice-profiles
     repo: WeMakeGood/extracting-voice-profiles
-    tag: v1.1.0
+    tag: v1.1.1
 
   - name: generating-audience-profiles
     repo: WeMakeGood/generating-audience-profiles
-    tag: v1.0.0
+    tag: v1.0.1
 
   - name: generating-divi-variables
     repo: WeMakeGood/generating-divi-variables
-    tag: v2.1.2
+    tag: v2.1.3
 
   - name: generating-meeting-reports
     repo: WeMakeGood/generating-meeting-reports
-    tag: v1.0.1
+    tag: v1.0.2
 
   - name: generating-writing-standards
     repo: WeMakeGood/generating-writing-standards
-    tag: v1.1.0
+    tag: v1.1.1
 
   - name: outlining-dictation
     repo: WeMakeGood/outlining-dictation
-    tag: v1.0.0
+    tag: v1.0.1
 
   - name: planning-social-campaigns
     repo: WeMakeGood/planning-social-campaigns
-    tag: v1.0.1
+    tag: v1.0.2
 
   - name: processing-docx-edits
     repo: WeMakeGood/processing-docx-edits
-    tag: v1.0.1
+    tag: v1.0.2
 
   - name: researching-youtube-channels
     repo: WeMakeGood/researching-youtube-channels
-    tag: v1.0.1
+    tag: v1.0.2
 
   - name: scripting-article-videos
     repo: WeMakeGood/scripting-article-videos
-    tag: v1.1.0
+    tag: v1.1.1
 
   - name: synthesizing-interviews
     repo: WeMakeGood/synthesizing-interviews
-    tag: v1.0.1
+    tag: v1.0.2
 
   - name: writing-case-studies
     repo: WeMakeGood/writing-case-studies
-    tag: v1.0.1
+    tag: v1.0.2
 
   - name: writing-project-dossiers
     repo: WeMakeGood/writing-project-dossiers
-    tag: v1.0.1
+    tag: v1.0.2
