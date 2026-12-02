@@ -11,9 +11,8 @@ Run from the aggregator repo root:
     python3 scripts/sync_skills.py
 
 Requirements: gh CLI authenticated (with access to private repos if any are
-listed in skills.yaml), Python 3.10+, PyYAML or skills.yaml in JSON.
+listed in skills.yaml), Python 3.10+. No third-party packages.
 """
-import json
 import shutil
 import subprocess
 import sys
@@ -40,14 +39,30 @@ def find_plugin_skills_dir() -> Path:
 
 
 def load_manifest() -> list:
-    """Parse the skills manifest. Supports YAML or JSON-as-YAML."""
-    text = MANIFEST.read_text()
-    try:
-        import yaml
-        data = yaml.safe_load(text)
-    except ImportError:
-        data = json.loads(text)
-    return data["skills"]
+    """Parse skills.yaml without PyYAML, which no Python ships with.
+
+    The manifest is a flat list under `skills:` of entries with `name`, `repo`
+    and `tag`, plus comments and blank lines. Anything else stops the sync
+    rather than being guessed at.
+    """
+    skills = []
+    for n, raw in enumerate(MANIFEST.read_text().splitlines(), 1):
+        line = raw.split("#", 1)[0].rstrip()
+        if not line.strip() or line == "skills:":
+            continue
+        item = line.strip()
+        if item.startswith("- "):
+            skills.append({})
+            item = item[2:].strip()
+        key, sep, value = item.partition(":")
+        if not sep or not skills or key.strip() not in ("name", "repo", "tag"):
+            raise RuntimeError(f"skills.yaml line {n} isn't a name/repo/tag entry: {raw!r}")
+        skills[-1][key.strip()] = value.strip().strip("\"'")
+    for entry in skills:
+        missing = {"name", "repo", "tag"} - entry.keys()
+        if missing:
+            raise RuntimeError(f"skills.yaml entry {entry} is missing {sorted(missing)}")
+    return skills
 
 
 def fetch_release_zip(repo: str, tag: str, dest_dir: Path) -> Path:
